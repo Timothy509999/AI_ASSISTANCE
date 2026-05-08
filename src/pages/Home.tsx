@@ -1,7 +1,6 @@
 import CanvasBackground from "../sections/CanvasBackground";
 import Navigation from "../sections/Navigation";
 import HeroSection from "../sections/HeroSection";
-import ChatDemoSection from "../sections/ChatDemoSection";
 import PaymentSection from "../sections/PaymentSection";
 import AssignmentSection from "../sections/AssignmentSection";
 import EcosystemSection from "../sections/EcosystemSection";
@@ -14,7 +13,6 @@ export default function Home() {
 
       <main className="relative">
         <HeroSection />
-        <ChatDemoSection />
         <PaymentSection />
         <AssignmentSection />
         <EcosystemSection />
